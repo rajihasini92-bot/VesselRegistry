@@ -1,64 +1,64 @@
 job_id,vessel_imo,equipment_id,description,priority,due_date,completed_on,cost_usd
 MJ-0001,9310006,EQ-0101,"Main engine unit overhaul (piston, liner, rings)",Low,2026-03-15,2026-03-22,84604.10
-MJ-0002,9310006,EQ-0102,"Auxiliary generator 12,000 h decarbonisation",Medium,2026-04-12,2026-04-14,14494.07
-MJ-0003,9310006,EQ-0103,Cargo pump mechanical seal replacement,High,2026-06-20,2026-06-27,24253.97
-MJ-0004,9310006,EQ-0104,"Boiler survey, tube cleaning and safety-valve test",Critical,2026-09-30,,9181.80
-MJ-0005,9322372,EQ-0201,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-03-30,2026-03-30,103581.26
-MJ-0006,9322372,EQ-0202,"Auxiliary generator 12,000 h decarbonisation",High,2026-10-12,2026-10-18,18457.39
-MJ-0007,9322372,EQ-0203,Deck crane wire renewal and slewing-ring inspection,Medium,2027-04-04,,12690.85
-MJ-0008,9322372,EQ-0204,Ballast water treatment UV lamp & filter service,Medium,2026-08-23,2026-08-18,11921.28
-MJ-0009,9334741,EQ-0301,"Main engine unit overhaul (piston, liner, rings)",High,2026-08-01,2026-07-29,58355.48
-MJ-0010,9334741,EQ-0302,"Auxiliary generator 12,000 h decarbonisation",Low,2025-12-22,2025-12-23,11590.66
-MJ-0011,9334741,EQ-0303,Cargo pump mechanical seal replacement,Medium,2026-01-20,2026-01-23,30432.13
-MJ-0012,9334741,EQ-0304,"Boiler survey, tube cleaning and safety-valve test",High,2026-10-13,,13380.30
-MJ-0013,9347114,EQ-0401,"Main engine unit overhaul (piston, liner, rings)",Low,2026-09-16,2026-09-17,103735.83
-MJ-0014,9347114,EQ-0402,"Auxiliary generator 12,000 h decarbonisation",Medium,2025-12-10,2025-12-02,12905.01
-MJ-0015,9347114,EQ-0403,Deck crane wire renewal and slewing-ring inspection,Medium,2026-12-23,,27323.76
-MJ-0016,9347114,EQ-0404,Ballast water treatment UV lamp & filter service,Low,2026-06-30,2026-06-22,11030.10
-MJ-0017,9359480,EQ-0501,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-01-30,2026-02-06,66516.50
-MJ-0018,9359480,EQ-0502,"Auxiliary generator 12,000 h decarbonisation",High,2026-08-14,2026-08-20,24067.67
-MJ-0019,9359480,EQ-0503,Cargo pump mechanical seal replacement,Low,2026-06-17,2026-06-14,11570.20
-MJ-0020,9359480,EQ-0504,"Boiler survey, tube cleaning and safety-valve test",Critical,2026-08-27,,10883.73
-MJ-0021,9371854,EQ-0601,"Main engine unit overhaul (piston, liner, rings)",High,2026-06-24,2026-06-27,80786.76
-MJ-0022,9371854,EQ-0602,"Auxiliary generator 12,000 h decarbonisation",Low,2026-04-18,2026-04-12,10447.33
-MJ-0023,9371854,EQ-0603,Deck crane wire renewal and slewing-ring inspection,Medium,2027-02-25,,20710.53
-MJ-0024,9371854,EQ-0604,Ballast water treatment UV lamp & filter service,High,2026-08-20,2026-08-21,9962.58
-MJ-0025,9384227,EQ-0701,"Main engine unit overhaul (piston, liner, rings)",Low,2026-05-18,2026-05-19,61717.06
-MJ-0026,9384227,EQ-0702,"Auxiliary generator 12,000 h decarbonisation",Medium,2026-08-16,2026-08-12,11537.39
-MJ-0027,9384227,EQ-0703,Cargo pump mechanical seal replacement,High,2026-10-10,2026-10-14,20587.27
-MJ-0028,9384227,EQ-0704,"Boiler survey, tube cleaning and safety-valve test",High,2026-10-28,,15717.72
-MJ-0029,9396593,EQ-0801,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-05-15,2026-05-21,98860.19
-MJ-0030,9396593,EQ-0802,"Auxiliary generator 12,000 h decarbonisation",High,2025-12-10,2025-12-03,23277.41
-MJ-0031,9396593,EQ-0803,Deck crane wire renewal and slewing-ring inspection,Medium,2027-01-27,,25903.49
-MJ-0032,9396593,EQ-0804,Ballast water treatment UV lamp & filter service,Medium,2025-12-14,2025-12-05,7542.63
-MJ-0033,9408968,EQ-0901,"Main engine unit overhaul (piston, liner, rings)",High,2026-08-10,2026-08-09,109426.85
-MJ-0034,9408968,EQ-0902,"Auxiliary generator 12,000 h decarbonisation",Low,2026-02-12,2026-02-08,19670.97
-MJ-0035,9408968,EQ-0903,Cargo pump mechanical seal replacement,Medium,2026-10-09,2026-10-08,21927.90
-MJ-0036,9408968,EQ-0904,"Boiler survey, tube cleaning and safety-valve test",Critical,2026-09-02,,16304.20
-MJ-0037,9421336,EQ-1001,"Main engine unit overhaul (piston, liner, rings)",Low,2026-08-10,2026-08-11,59592.26
-MJ-0038,9421336,EQ-1002,"Auxiliary generator 12,000 h decarbonisation",Medium,2026-05-30,2026-05-22,17442.95
-MJ-0039,9421336,EQ-1003,Deck crane wire renewal and slewing-ring inspection,Medium,2027-01-12,,32767.61
-MJ-0040,9421336,EQ-1004,Ballast water treatment UV lamp & filter service,Low,2026-07-12,2026-07-08,13591.11
-MJ-0041,9433705,EQ-1101,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-06-01,2026-05-27,105132.14
-MJ-0042,9433705,EQ-1102,"Auxiliary generator 12,000 h decarbonisation",High,2025-12-11,2025-12-07,20741.57
-MJ-0043,9433705,EQ-1103,Cargo pump mechanical seal replacement,Low,2026-09-29,2026-09-30,23782.30
-MJ-0044,9433705,EQ-1104,"Boiler survey, tube cleaning and safety-valve test",High,2026-08-18,,17757.27
-MJ-0045,9446075,EQ-1201,"Main engine unit overhaul (piston, liner, rings)",High,2026-10-16,2026-10-20,60702.98
-MJ-0046,9446075,EQ-1202,"Auxiliary generator 12,000 h decarbonisation",Low,2026-04-01,2026-03-28,18976.00
-MJ-0047,9446075,EQ-1203,Deck crane wire renewal and slewing-ring inspection,Medium,2026-12-31,,14334.43
-MJ-0048,9446075,EQ-1204,Ballast water treatment UV lamp & filter service,High,2026-03-11,2026-03-07,8928.02
-MJ-0049,9458444,EQ-1301,"Main engine unit overhaul (piston, liner, rings)",Low,2026-03-27,2026-03-18,106029.74
-MJ-0050,9458444,EQ-1302,"Auxiliary generator 12,000 h decarbonisation",Medium,2026-07-11,2026-07-09,11309.05
-MJ-0051,9458444,EQ-1303,Cargo pump mechanical seal replacement,High,2026-01-19,2026-01-19,11783.82
-MJ-0052,9458444,EQ-1304,"Boiler survey, tube cleaning and safety-valve test",Critical,2026-10-01,,10323.30
-MJ-0053,9470818,EQ-1401,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-07-19,2026-07-26,117041.97
-MJ-0054,9470818,EQ-1402,"Auxiliary generator 12,000 h decarbonisation",High,2026-07-30,2026-07-29,12618.21
-MJ-0055,9470818,EQ-1403,Deck crane wire renewal and slewing-ring inspection,Medium,2027-03-08,,19802.33
-MJ-0056,9470818,EQ-1404,Ballast water treatment UV lamp & filter service,Medium,2026-06-21,2026-06-23,8956.43
-MJ-0057,9483188,EQ-1501,"Main engine unit overhaul (piston, liner, rings)",High,2026-09-01,2026-08-26,112554.19
-MJ-0058,9483188,EQ-1502,"Auxiliary generator 12,000 h decarbonisation",Low,2026-08-20,2026-08-25,21607.02
-MJ-0059,9483188,EQ-1503,Cargo pump mechanical seal replacement,Medium,2026-07-23,2026-07-28,25446.34
-MJ-0060,9483188,EQ-1504,"Boiler survey, tube cleaning and safety-valve test",High,2026-11-12,,14515.79
+MJ-0002,9310006,EQ-0102,"Auxiliary generator 12,000 h decarbonisation",High,2026-09-18,,14494.07
+MJ-0003,9310006,EQ-0103,Cargo pump mechanical seal replacement,High,2026-10-16,2026-10-13,25702.41
+MJ-0004,9310006,EQ-0104,"Boiler survey, tube cleaning and safety-valve test",Critical,2026-11-02,,17767.89
+MJ-0005,9322372,EQ-0201,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-09-12,2026-09-14,53413.24
+MJ-0006,9322372,EQ-0202,"Auxiliary generator 12,000 h decarbonisation",High,2026-04-16,2026-04-06,17819.10
+MJ-0007,9322372,EQ-0203,Deck crane wire renewal and slewing-ring inspection,Medium,2027-04-18,,34334.43
+MJ-0008,9322372,EQ-0204,Ballast water treatment UV lamp & filter service,Medium,2025-12-15,2025-12-09,13208.79
+MJ-0009,9334741,EQ-0301,"Main engine unit overhaul (piston, liner, rings)",High,2026-04-27,2026-04-22,46771.94
+MJ-0010,9334741,EQ-0302,"Auxiliary generator 12,000 h decarbonisation",Low,2025-12-27,2026-01-03,15047.19
+MJ-0011,9334741,EQ-0303,Cargo pump mechanical seal replacement,High,2026-11-23,,24161.73
+MJ-0012,9334741,EQ-0304,"Boiler survey, tube cleaning and safety-valve test",High,2026-05-14,2026-05-21,15929.98
+MJ-0013,9347114,EQ-0401,"Main engine unit overhaul (piston, liner, rings)",Low,2025-12-13,2025-12-05,88529.71
+MJ-0014,9347114,EQ-0402,"Auxiliary generator 12,000 h decarbonisation",Medium,2027-02-27,,18505.84
+MJ-0015,9347114,EQ-0403,Deck crane wire renewal and slewing-ring inspection,High,2026-01-28,2026-01-28,34915.83
+MJ-0016,9347114,EQ-0404,Ballast water treatment UV lamp & filter service,Low,2026-04-16,2026-04-12,5885.51
+MJ-0017,9359480,EQ-0501,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-06-24,2026-06-29,47695.15
+MJ-0018,9359480,EQ-0502,"Auxiliary generator 12,000 h decarbonisation",Critical,2026-10-12,,24887.46
+MJ-0019,9359480,EQ-0503,Cargo pump mechanical seal replacement,Low,2026-02-06,2026-01-28,15848.88
+MJ-0020,9359480,EQ-0504,"Boiler survey, tube cleaning and safety-valve test",Medium,2026-04-22,2026-04-15,11318.76
+MJ-0021,9371854,EQ-0601,"Main engine unit overhaul (piston, liner, rings)",Medium,2027-02-19,,47265.53
+MJ-0022,9371854,EQ-0602,"Auxiliary generator 12,000 h decarbonisation",Low,2026-07-14,2026-07-20,15247.92
+MJ-0023,9371854,EQ-0603,Deck crane wire renewal and slewing-ring inspection,Medium,2026-05-27,2026-05-27,26853.36
+MJ-0024,9371854,EQ-0604,Ballast water treatment UV lamp & filter service,High,2026-04-19,2026-04-13,10444.61
+MJ-0025,9384227,EQ-0701,"Main engine unit overhaul (piston, liner, rings)",High,2026-11-09,,96672.60
+MJ-0026,9384227,EQ-0702,"Auxiliary generator 12,000 h decarbonisation",Medium,2026-04-15,2026-04-05,16718.94
+MJ-0027,9384227,EQ-0703,Cargo pump mechanical seal replacement,High,2026-03-23,2026-03-19,14543.30
+MJ-0028,9384227,EQ-0704,"Boiler survey, tube cleaning and safety-valve test",Medium,2027-04-16,,6068.74
+MJ-0029,9396593,EQ-0801,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-02-13,2026-02-06,81510.07
+MJ-0030,9396593,EQ-0802,"Auxiliary generator 12,000 h decarbonisation",High,2026-03-10,2026-02-28,16931.85
+MJ-0031,9396593,EQ-0803,Deck crane wire renewal and slewing-ring inspection,Low,2026-01-28,2026-01-21,34165.84
+MJ-0032,9396593,EQ-0804,Ballast water treatment UV lamp & filter service,Critical,2026-10-17,,8412.39
+MJ-0033,9408968,EQ-0901,"Main engine unit overhaul (piston, liner, rings)",High,2025-12-22,2025-12-27,112223.26
+MJ-0034,9408968,EQ-0902,"Auxiliary generator 12,000 h decarbonisation",Low,2026-01-19,2026-01-20,11435.20
+MJ-0035,9408968,EQ-0903,Cargo pump mechanical seal replacement,Medium,2027-03-20,,27330.42
+MJ-0036,9408968,EQ-0904,"Boiler survey, tube cleaning and safety-valve test",High,2026-05-31,2026-06-06,14151.98
+MJ-0037,9421336,EQ-1001,"Main engine unit overhaul (piston, liner, rings)",Low,2026-07-25,2026-07-29,117535.40
+MJ-0038,9421336,EQ-1002,"Auxiliary generator 12,000 h decarbonisation",Medium,2026-01-16,2026-01-15,11166.19
+MJ-0039,9421336,EQ-1003,Deck crane wire renewal and slewing-ring inspection,High,2026-11-17,,25085.82
+MJ-0040,9421336,EQ-1004,Ballast water treatment UV lamp & filter service,Low,2026-01-27,2026-01-23,10904.91
+MJ-0041,9433705,EQ-1101,"Main engine unit overhaul (piston, liner, rings)",Medium,2026-08-29,2026-08-22,75075.94
+MJ-0042,9433705,EQ-1102,"Auxiliary generator 12,000 h decarbonisation",Medium,2026-12-16,,16541.27
+MJ-0043,9433705,EQ-1103,Cargo pump mechanical seal replacement,Low,2026-02-06,2026-02-11,19071.46
+MJ-0044,9433705,EQ-1104,"Boiler survey, tube cleaning and safety-valve test",Medium,2026-04-28,2026-04-19,17150.06
+MJ-0045,9446075,EQ-1201,"Main engine unit overhaul (piston, liner, rings)",High,2026-09-25,2026-09-26,51867.54
+MJ-0046,9446075,EQ-1202,"Auxiliary generator 12,000 h decarbonisation",Critical,2026-09-10,,9510.30
+MJ-0047,9446075,EQ-1203,Deck crane wire renewal and slewing-ring inspection,Medium,2026-03-16,2026-03-06,26499.09
+MJ-0048,9446075,EQ-1204,Ballast water treatment UV lamp & filter service,High,2026-09-28,2026-09-28,10661.26
+MJ-0049,9458444,EQ-1301,"Main engine unit overhaul (piston, liner, rings)",Medium,2027-04-02,,55547.37
+MJ-0050,9458444,EQ-1302,"Auxiliary generator 12,000 h decarbonisation",Medium,2026-02-13,2026-02-07,11778.13
+MJ-0051,9458444,EQ-1303,Cargo pump mechanical seal replacement,High,2026-08-25,2026-08-30,15308.32
+MJ-0052,9458444,EQ-1304,"Boiler survey, tube cleaning and safety-valve test",Low,2026-10-10,2026-10-10,9713.34
+MJ-0053,9470818,EQ-1401,"Main engine unit overhaul (piston, liner, rings)",High,2026-11-15,,105615.78
+MJ-0054,9470818,EQ-1402,"Auxiliary generator 12,000 h decarbonisation",High,2025-12-23,2025-12-22,22152.37
+MJ-0055,9470818,EQ-1403,Deck crane wire renewal and slewing-ring inspection,Low,2026-08-24,2026-08-16,23852.85
+MJ-0056,9470818,EQ-1404,Ballast water treatment UV lamp & filter service,Medium,2027-01-25,,14509.36
+MJ-0057,9483188,EQ-1501,"Main engine unit overhaul (piston, liner, rings)",High,2026-03-23,2026-03-21,77850.81
+MJ-0058,9483188,EQ-1502,"Auxiliary generator 12,000 h decarbonisation",Low,2026-01-26,2026-01-16,11144.78
+MJ-0059,9483188,EQ-1503,Cargo pump mechanical seal replacement,Medium,2026-02-23,2026-02-22,10979.72
+MJ-0060,9483188,EQ-1504,"Boiler survey, tube cleaning and safety-valve test",Critical,2026-09-07,,9989.05
 MJ-9001,9310006,EQ-0101,Bad due date sample,High,2026-13-45,,1500.00
 MJ-9002,9310006,EQ-0102,Negative cost sample,Low,2026-06-01,2026-06-02,-250.00
 MJ-9003,9322372,EQ-7777,Unknown equipment sample,Medium,2026-07-01,,900.00

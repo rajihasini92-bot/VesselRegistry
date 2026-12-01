@@ -89,15 +89,16 @@ public sealed class SyntheticFleetGenerator(DateOnly referenceDate, int seed = 2
         };
         var cost = Math.Round((decimal)(minCost + _random.NextDouble() * (maxCost - minCost)), 2);
 
-        // Every 8th job (offset 3) is open and past due; offset 6 is open and due in future; the rest are completed.
+        // Every 7th job (offset 3) plus job index 1 is open and past due, so the first vessel has two overdue jobs;
+        // offset 6 is open and due in future; the rest are completed.
         string due, completed;
         JobPriority priority;
-        switch (k % 8)
+        switch (k == 1 ? 3 : k % 7)
         {
             case 3:
                 due = Date(referenceDate.AddDays(-_random.Next(5, 120)));
                 completed = "";
-                priority = k % 16 == 3 ? JobPriority.Critical : JobPriority.High;
+                priority = k % 14 == 3 ? JobPriority.Critical : JobPriority.High;
                 break;
             case 6:
                 due = Date(referenceDate.AddDays(_random.Next(10, 150)));
