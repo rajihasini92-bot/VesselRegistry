@@ -1,21 +1,41 @@
-﻿using System.Globalization;
-using VesselRegistry.DataGeneration;
+﻿using VesselRegistry.App;
 using VesselRegistry.Domain;
+using VesselRegistry.Export;
 using VesselRegistry.Import;
+using VesselRegistry.Reporting;
 
-var dataDir = args.Length > 1 ? args[1] : "data";
-var asOf = DateOnly.FromDateTime(DateTime.Today);
+using var cts = new CancellationTokenSource();
+Console.CancelKeyPress += (_, e) => { e.Cancel = true; cts.Cancel(); };
 
-if (args.FirstOrDefault() == "generate-data")
+try
 {
-    var counts = await new SyntheticFleetGenerator(asOf).WriteAsync(dataDir);
-    Console.WriteLine($"Wrote {counts} rows to {dataDir}");
-    return 0;
-}
+    var options = CommandLineOptions.Parse(args, DateOnly.FromDateTime(DateTime.Today));
+    var app = new FleetApplication(
+        new FleetImporter(),
+        fleet => new FleetReportService(fleet),
+        outputDir => new ReportExportService(outputDir, [new JsonReportExporter(), new CsvReportExporter()]),
+        Console.Out);
 
-var fleet = new Fleet();
-var summary = await new FleetImporter().ImportAsync(dataDir, fleet);
-Console.WriteLine(string.Create(CultureInfo.InvariantCulture,
-    $"Imported {summary.VesselsImported} vessels, {summary.EquipmentImported} equipment, {summary.JobsImported} jobs"));
-foreach (var issue in summary.Issues) Console.WriteLine($"  rejected {issue}");
-return 0;
+    return await app.RunAsync(options, cts.Token);
+}
+catch (ArgumentException ex)
+{
+    Console.Error.WriteLine($"error: {ex.Message}");
+    Console.Error.WriteLine(CommandLineOptions.Usage);
+    return 64;
+}
+catch (FileNotFoundException ex)
+{
+    Console.Error.WriteLine($"error: {ex.Message} (run from the repository root or pass --data <dir>)");
+    return 66;
+}
+catch (FleetDataException ex)
+{
+    Console.Error.WriteLine($"fleet data error: {ex.Message}");
+    return 65;
+}
+catch (OperationCanceledException)
+{
+    Console.Error.WriteLine("cancelled");
+    return 130;
+}
