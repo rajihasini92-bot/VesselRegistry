@@ -1,0 +1,62 @@
+equipment_id,vessel_imo,name,category,maker,installed_on
+EQ-0101,9310006,Main engine,MainEngine,MAN Energy Solutions,2022-09-01
+EQ-0102,9310006,Diesel generator No.1,AuxiliaryEngine,Yanmar,2022-11-01
+EQ-0103,9310006,Cargo oil pump No.1,CargoPump,Framo,2022-01-01
+EQ-0104,9310006,Auxiliary boiler,Boiler,Alfa Laval,2022-03-01
+EQ-0201,9322372,Main engine,MainEngine,MAN Energy Solutions,2008-02-01
+EQ-0202,9322372,Diesel generator No.1,AuxiliaryEngine,Yanmar,2008-08-01
+EQ-0203,9322372,Deck crane No.2,DeckCrane,MacGregor,2008-12-01
+EQ-0204,9322372,Ballast water treatment system,BallastSystem,Wärtsilä,2008-11-01
+EQ-0301,9334741,Main engine,MainEngine,MAN Energy Solutions,2017-07-01
+EQ-0302,9334741,Diesel generator No.1,AuxiliaryEngine,Yanmar,2017-11-01
+EQ-0303,9334741,Cargo oil pump No.1,CargoPump,Framo,2017-01-01
+EQ-0304,9334741,Auxiliary boiler,Boiler,Alfa Laval,2017-12-01
+EQ-0401,9347114,Main engine,MainEngine,MAN Energy Solutions,2018-12-01
+EQ-0402,9347114,Diesel generator No.1,AuxiliaryEngine,Yanmar,2018-07-01
+EQ-0403,9347114,Deck crane No.2,DeckCrane,MacGregor,2018-08-01
+EQ-0404,9347114,Ballast water treatment system,BallastSystem,Wärtsilä,2018-08-01
+EQ-0501,9359480,Main engine,MainEngine,MAN Energy Solutions,2012-05-01
+EQ-0502,9359480,Diesel generator No.1,AuxiliaryEngine,Yanmar,2012-05-01
+EQ-0503,9359480,Cargo oil pump No.1,CargoPump,Framo,2012-02-01
+EQ-0504,9359480,Auxiliary boiler,Boiler,Alfa Laval,2012-03-01
+EQ-0601,9371854,Main engine,MainEngine,MAN Energy Solutions,2017-07-01
+EQ-0602,9371854,Diesel generator No.1,AuxiliaryEngine,Yanmar,2017-11-01
+EQ-0603,9371854,Deck crane No.2,DeckCrane,MacGregor,2017-07-01
+EQ-0604,9371854,Ballast water treatment system,BallastSystem,Wärtsilä,2017-07-01
+EQ-0701,9384227,Main engine,MainEngine,MAN Energy Solutions,2020-02-01
+EQ-0702,9384227,Diesel generator No.1,AuxiliaryEngine,Yanmar,2020-01-01
+EQ-0703,9384227,Cargo oil pump No.1,CargoPump,Framo,2020-05-01
+EQ-0704,9384227,Auxiliary boiler,Boiler,Alfa Laval,2020-06-01
+EQ-0801,9396593,Main engine,MainEngine,MAN Energy Solutions,2015-03-01
+EQ-0802,9396593,Diesel generator No.1,AuxiliaryEngine,Yanmar,2015-01-01
+EQ-0803,9396593,Deck crane No.2,DeckCrane,MacGregor,2015-03-01
+EQ-0804,9396593,Ballast water treatment system,BallastSystem,Wärtsilä,2015-05-01
+EQ-0901,9408968,Main engine,MainEngine,MAN Energy Solutions,2009-11-01
+EQ-0902,9408968,Diesel generator No.1,AuxiliaryEngine,Yanmar,2009-08-01
+EQ-0903,9408968,Cargo oil pump No.1,CargoPump,Framo,2009-09-01
+EQ-0904,9408968,Auxiliary boiler,Boiler,Alfa Laval,2009-12-01
+EQ-1001,9421336,Main engine,MainEngine,MAN Energy Solutions,2008-10-01
+EQ-1002,9421336,Diesel generator No.1,AuxiliaryEngine,Yanmar,2008-07-01
+EQ-1003,9421336,Deck crane No.2,DeckCrane,MacGregor,2008-08-01
+EQ-1004,9421336,Ballast water treatment system,BallastSystem,Wärtsilä,2008-05-01
+EQ-1101,9433705,Main engine,MainEngine,MAN Energy Solutions,2016-03-01
+EQ-1102,9433705,Diesel generator No.1,AuxiliaryEngine,Yanmar,2016-05-01
+EQ-1103,9433705,Cargo oil pump No.1,CargoPump,Framo,2016-12-01
+EQ-1104,9433705,Auxiliary boiler,Boiler,Alfa Laval,2016-01-01
+EQ-1201,9446075,Main engine,MainEngine,MAN Energy Solutions,2021-08-01
+EQ-1202,9446075,Diesel generator No.1,AuxiliaryEngine,Yanmar,2021-08-01
+EQ-1203,9446075,Deck crane No.2,DeckCrane,MacGregor,2021-07-01
+EQ-1204,9446075,Ballast water treatment system,BallastSystem,Wärtsilä,2021-08-01
+EQ-1301,9458444,Main engine,MainEngine,MAN Energy Solutions,2020-03-01
+EQ-1302,9458444,Diesel generator No.1,AuxiliaryEngine,Yanmar,2020-03-01
+EQ-1303,9458444,Cargo oil pump No.1,CargoPump,Framo,2020-04-01
+EQ-1304,9458444,Auxiliary boiler,Boiler,Alfa Laval,2020-05-01
+EQ-1401,9470818,Main engine,MainEngine,MAN Energy Solutions,2010-10-01
+EQ-1402,9470818,Diesel generator No.1,AuxiliaryEngine,Yanmar,2010-06-01
+EQ-1403,9470818,Deck crane No.2,DeckCrane,MacGregor,2010-12-01
+EQ-1404,9470818,Ballast water treatment system,BallastSystem,Wärtsilä,2010-05-01
+EQ-1501,9483188,Main engine,MainEngine,MAN Energy Solutions,2017-03-01
+EQ-1502,9483188,Diesel generator No.1,AuxiliaryEngine,Yanmar,2017-01-01
+EQ-1503,9483188,Cargo oil pump No.1,CargoPump,Framo,2017-04-01
+EQ-1504,9483188,Auxiliary boiler,Boiler,Alfa Laval,2017-04-01
+EQ-9901,1234567,Orphan purifier,AuxiliaryEngine,Alfa Laval,2018-03-01
